@@ -1,0 +1,22 @@
+# Core Dependencies
+pydantic>=2.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Ollama Integration
+ollama>=0.1.0
+
+# Scholarly & Web
+scholarly>=1.7.10
+
+# Data Storage
+python-json-logger>=2.0.7
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
